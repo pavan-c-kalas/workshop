@@ -123,3 +123,5 @@ Fill in the *Actual* and *Status* columns after running each test.
 - Synthetic data only; real results depend on real data.
 - At-risk thresholds are choices made by the team, not universal values.
 - LLM output can vary between runs, so it is checked against the computed statistics.
+
+**Live demo:** https://pavan-kalas-students-analytics.streamlit.app/
